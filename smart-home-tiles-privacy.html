@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Smart Home Tiles</title>
+  <meta name="description" content="Privacy policy for the Smart Home Tiles app." />
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 50% -10%, #1c2733 0%, var(--bg) 60%) fixed, var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 16px 56px;
+      line-height: 1.7;
+    }
+    main {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 48px 44px;
+      max-width: 720px;
+      width: 100%;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.4);
+    }
+    .back {
+      display: inline-block;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      margin-bottom: 24px;
+      transition: color 0.15s ease;
+    }
+    .back:hover { color: var(--accent); }
+    h1 { font-size: 1.7rem; letter-spacing: -0.02em; margin-bottom: 6px; }
+    .date { color: var(--muted); font-size: 0.9rem; margin-bottom: 28px; }
+    p { margin-bottom: 14px; color: #c9d1d9; }
+    h2 {
+      font-size: 1.05rem;
+      margin-top: 30px;
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+    ul { margin: 0 0 14px 22px; color: #c9d1d9; }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text); font-weight: 600; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.8rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="/">&larr; Back to home</a>
+    <h1>Privacy Policy &mdash; Smart Home Tiles</h1>
+    <p class="date">Last updated: December 6, 2026</p>
+
+    <p><strong>&ldquo;Smart Home Tiles&rdquo;</strong> (the &ldquo;App&rdquo;, package <code>com.ziyaulhuk.alexa</code>) is a smart-home control app. You sign in with your existing Amazon account, and the App uses Amazon&rsquo;s Alexa smart-home service to show and control your devices (lights, switches, fans, and more). This policy explains how the App handles information.</p>
+
+    <h2>1. Information We Collect</h2>
+    <p>The App does <strong>not</strong> collect, store, sell, or share any personal information about you. The developer of the App:</p>
+    <ul>
+      <li>Does not operate any server that receives your data.</li>
+      <li>Does not use analytics, crash reporting, advertising, or tracking SDKs.</li>
+      <li>Does not collect device identifiers, location, contacts, or usage data.</li>
+      <li>Does not sell or share data with any third party.</li>
+    </ul>
+
+    <h2>2. Data Stored On Your Device</h2>
+    <p>The App stores the following locally, in App-private storage:</p>
+    <ul>
+      <li><strong>Amazon session credentials</strong> &mdash; after you sign in, the OAuth session needed to talk to Amazon is stored encrypted at rest using your phone&rsquo;s Android Keystore (hardware-backed where available). It is used only to authenticate your requests to Amazon and is never transmitted to anyone except Amazon.</li>
+      <li><strong>Your favorites and last-confirmed device states</strong> &mdash; stored so your home-screen widgets can show your devices between app launches.</li>
+    </ul>
+    <p>You can delete all of this data at any time by uninstalling the App.</p>
+
+    <h2>3. Data Sent To Third Parties</h2>
+    <p>Your sign-in and device commands go directly from your phone to <strong>Amazon.com</strong> (your regional Amazon site), the service you chose to use. This communication is protected in transit (HTTPS) and is made on behalf of your own Amazon account. No other third party receives any data.</p>
+
+    <h2>4. Analytics, Advertising &amp; Tracking</h2>
+    <p>The App does not use analytics, advertising, or third-party tracking services of any kind. It contains no ad SDKs and no data-collection libraries. Its only permission is internet access.</p>
+
+    <h2>5. Your Amazon Account</h2>
+    <p>You are responsible for your Amazon account and its terms of service. Amazon&rsquo;s own privacy practices apply to the data you provide to Amazon.</p>
+
+    <h2>6. Children&rsquo;s Privacy</h2>
+    <p>The App is not directed at children under 13 and does not knowingly collect any information from anyone, including children.</p>
+
+    <h2>7. Changes To This Policy</h2>
+    <p>If the App ever starts collecting data (it currently does not), this policy will be updated before any such change ships, and the date above will change.</p>
+
+    <h2>8. Contact</h2>
+    <p>If you have questions about this policy, contact us at: <a href="mailto:ziyaulhuk@gmail.com">ziyaulhuk@gmail.com</a></p>
+
+    <footer>Built with plain HTML &amp; CSS &middot; Hosted on GitHub Pages</footer>
+  </main>
+</body>
+</html>
