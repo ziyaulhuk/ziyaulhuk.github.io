@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Home Tiles — your Alexa devices, one tap away</title>
+  <meta name="description" content="Smart Home Tiles is a free, unofficial Android app that puts your favorite Amazon Alexa smart-home devices one tap away — in the app and on your home screen. No hubs, no ads, no data collection." />
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 50% -10%, #1c2733 0%, var(--bg) 60%) fixed, var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 16px 16px 48px; }
+    .back { display: inline-block; margin: 8px 0 24px; color: var(--muted); text-decoration: none; font-size: 0.9rem; }
+    .back:hover { color: var(--accent); }
+    .hero { text-align: center; padding: 32px 24px 8px; }
+    .app-icon {
+      width: 96px; height: 96px; border-radius: 24px; margin: 0 auto 24px;
+      background: linear-gradient(135deg, #14532d, #166534);
+      display: flex; align-items: center; justify-content: center; font-size: 3rem;
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
+    }
+    h1 { font-size: 2.4rem; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .tagline { color: var(--muted); font-size: 1.1rem; line-height: 1.6; max-width: 580px; margin: 0 auto 28px; }
+    .cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 16px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 24px; border-radius: 999px; text-decoration: none;
+      font-size: 1rem; font-weight: 600; border: 1px solid var(--border);
+      color: var(--text); background: #21262d;
+      transition: border-color 0.15s ease, transform 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #0d1117; }
+    .btn.primary:hover { background: #79b8ff; }
+    .meta { color: var(--muted); font-size: 0.85rem; }
+    section { margin-top: 48px; }
+    h2 {
+      font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.12em;
+      color: var(--muted); margin-bottom: 16px;
+    }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    .card p { line-height: 1.7; }
+    .card p + p { margin-top: 12px; }
+    .card a { color: var(--accent); }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .feature { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+    .feature strong { display: block; margin-bottom: 6px; font-size: 0.98rem; }
+    .feature span { color: var(--muted); font-size: 0.88rem; line-height: 1.55; }
+    .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+    .shot { border: 1px solid var(--border); border-radius: 16px; overflow: hidden; background: var(--card); }
+    .shot img { display: block; width: 100%; height: auto; }
+    .shot figcaption { padding: 10px 14px; color: var(--muted); font-size: 0.82rem; text-align: center; }
+    .disclaimer {
+      border: 1px solid #3d2d12; background: #1a1508; border-radius: 16px;
+      padding: 20px 24px; color: #d4b96a; font-size: 0.9rem; line-height: 1.6;
+    }
+    footer { margin-top: 48px; text-align: center; color: var(--muted); font-size: 0.8rem; }
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="/">← Back to ziyaulhuk.github.io</a>
+
+    <div class="hero">
+      <div class="app-icon">💡</div>
+      <h1>Smart Home Tiles</h1>
+      <p class="tagline">Your favorite Amazon Alexa smart-home devices, one tap away — in the app and right on your home screen.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/ziyaulhuk/smart-home-tiles/releases/latest" target="_blank" rel="noopener">⬇ Download APK</a>
+        <a class="btn" href="https://github.com/ziyaulhuk/smart-home-tiles" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+      <p class="meta">Free · Android 8.0+ · No ads · No account · Open source</p>
+    </div>
+
+    <section>
+      <h2>How it works</h2>
+      <div class="card">
+        <p>Sign in with your existing Amazon account and Smart Home Tiles connects <strong>directly</strong> to Amazon's Alexa smart-home service. No hubs, no third-party servers, no extra accounts, no ads, no analytics.</p>
+        <p>Your Amazon password is typed only into Amazon's own sign-in page — the app never sees or stores it. The session is kept encrypted on your phone with Android Keystore, and the only permission the app requests is internet access.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Features</h2>
+      <div class="features">
+        <div class="feature"><strong>⭐ Favorites dashboard</strong><span>Your favorite lights, switches, plugs, and fans in one tap, with an "On now" strip showing what's currently on.</span></div>
+        <div class="feature"><strong>📱 Home-screen widgets</strong><span>A 3×4 favorites grid and a compact "On now" pill — toggle devices straight from your launcher.</span></div>
+        <div class="feature"><strong>🔌 Full device list</strong><span>Every device in your Amazon smart home, grouped, with power toggles, brightness sliders, and bulk favorites.</span></div>
+        <div class="feature"><strong>✅ Confirmed state only</strong><span>Every command is verified with a separate state read before the UI updates. No optimistic toggles, ever.</span></div>
+        <div class="feature"><strong>🔒 Private by design</strong><span>Encrypted local session, no analytics, no data collection. The only network traffic is to Amazon itself.</span></div>
+        <div class="feature"><strong>💾 Backup &amp; restore</strong><span>Move your session and favorites between installs with a password-encrypted, account-bound backup file.</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Screenshots</h2>
+      <div class="shots">
+        <figure class="shot">
+          <img src="https://raw.githubusercontent.com/ziyaulhuk/smart-home-tiles/main/docs/preview-widgets.png" alt="Smart Home Tiles home-screen widgets" loading="lazy" />
+          <figcaption>Home-screen widgets</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://raw.githubusercontent.com/ziyaulhuk/smart-home-tiles/main/docs/screen.png" alt="Sign in screen" loading="lazy" />
+          <figcaption>Sign in with Amazon</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://raw.githubusercontent.com/ziyaulhuk/smart-home-tiles/main/docs/screen2.png" alt="Settings with widgets and backup" loading="lazy" />
+          <figcaption>Widgets &amp; backup</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Install</h2>
+      <div class="card">
+        <p>Download the APK from the <a href="https://github.com/ziyaulhuk/smart-home-tiles/releases" target="_blank" rel="noopener">releases page</a> and install it on your Android phone (Android 8.0 / API 26 or newer):</p>
+        <p><code>latest</code> — rolling release, rebuilt on every push to main · <code>v1.1.1</code>, … — permanent versioned releases.</p>
+        <p>1. Tap the APK file on your phone (or open it from a file manager).<br />2. Allow "Install unknown apps" for your browser/file manager when prompted.<br />3. Install, open the app, and sign in with your Amazon account.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <div class="card">
+        <p>The app collects no data and has no analytics. Session credentials live only on your device, encrypted with Android Keystore. <a href="/smart-home-tiles-privacy.html">Read the full privacy policy →</a></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="disclaimer">⚠️ <strong>Unofficial app.</strong> Smart Home Tiles is not an Amazon product and is not affiliated with, endorsed by, or sponsored by Amazon. It uses Amazon's consumer smart-home APIs, which are not officially documented and may change at any time. Use at your own risk — automated access to consumer accounts may conflict with Amazon's terms of service.</div>
+    </section>
+
+    <footer>Built with plain HTML &amp; CSS · Hosted on GitHub Pages · <a href="/">ziyaulhuk.github.io</a></footer>
+  </div>
+</body>
+</html>

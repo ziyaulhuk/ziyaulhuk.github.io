@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arivu: AI Quran Companion — offline Quran app with on-device AI search</title>
+  <meta name="description" content="Arivu is a free, offline-first Android Quran app with on-device AI smart search, tafsir, 3,582 hadith, prayer times, Qibla, and a Hijri calendar. Tamil & English. No ads, no account, no data collection." />
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 50% -10%, #1c2733 0%, var(--bg) 60%) fixed, var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 16px 16px 48px; }
+    .back { display: inline-block; margin: 8px 0 24px; color: var(--muted); text-decoration: none; font-size: 0.9rem; }
+    .back:hover { color: var(--accent); }
+    .hero { text-align: center; padding: 32px 24px 8px; }
+    .app-icon {
+      width: 96px; height: 96px; border-radius: 24px; margin: 0 auto 24px;
+      background: linear-gradient(135deg, #14532d, #166534);
+      display: flex; align-items: center; justify-content: center; font-size: 3rem;
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
+    }
+    h1 { font-size: 2.4rem; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .tagline { color: var(--muted); font-size: 1.1rem; line-height: 1.6; max-width: 580px; margin: 0 auto 28px; }
+    .cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 16px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 24px; border-radius: 999px; text-decoration: none;
+      font-size: 1rem; font-weight: 600; border: 1px solid var(--border);
+      color: var(--text); background: #21262d;
+      transition: border-color 0.15s ease, transform 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #0d1117; }
+    .btn.primary:hover { background: #79b8ff; }
+    .meta { color: var(--muted); font-size: 0.85rem; }
+    section { margin-top: 48px; }
+    h2 {
+      font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.12em;
+      color: var(--muted); margin-bottom: 16px;
+    }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    .card p { line-height: 1.7; }
+    .card p + p { margin-top: 12px; }
+    .card a { color: var(--accent); }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .feature { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+    .feature strong { display: block; margin-bottom: 6px; font-size: 0.98rem; }
+    .feature span { color: var(--muted); font-size: 0.88rem; line-height: 1.55; }
+    .disclaimer {
+      border: 1px solid #3d2d12; background: #1a1508; border-radius: 16px;
+      padding: 20px 24px; color: #d4b96a; font-size: 0.9rem; line-height: 1.6;
+    }
+    footer { margin-top: 48px; text-align: center; color: var(--muted); font-size: 0.8rem; }
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="/">← Back to ziyaulhuk.github.io</a>
+
+    <div class="hero">
+      <div class="app-icon">📖</div>
+      <h1>Arivu: AI Quran Companion</h1>
+      <p class="tagline">An offline-first Quran app with on-device AI search, tafsir, hadith, prayer times, and more — in Tamil and English.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.ziyaulhuk.arivu" target="_blank" rel="noopener">Get it on Google Play</a>
+      </div>
+      <p class="meta">Free · Android · No ads · No account · Works fully offline</p>
+    </div>
+
+    <section>
+      <h2>How it works</h2>
+      <div class="card">
+        <p><strong>Arivu</strong> (அறிவு — "knowledge") is built offline-first. The core Quran content ships inside the app, and larger data — translations, tafsir, and the AI search model — arrives on demand as <strong>content packs</strong>. Once downloaded, everything works with zero connectivity.</p>
+        <p>The headline feature is <strong>AI Smart Search</strong>: a semantic search powered by an embedding model that runs entirely on your phone. Ask a question in plain language and it finds the verses that match the <em>meaning</em> — no network, no server, no query ever leaves your device.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Features</h2>
+      <div class="features">
+        <div class="feature"><strong>📖 Quran reader</strong><span>Arabic, English &amp; Tamil text with a surah grid, Juz map, bookmarks, and continue-reading.</span></div>
+        <div class="feature"><strong>🤖 AI Smart Search</strong><span>Semantic, meaning-based search using an on-device embedding model. Fully offline — nothing is sent anywhere.</span></div>
+        <div class="feature"><strong>🕌 3,582 hadith</strong><span>A complete hadith collection built in, searchable alongside the Quran.</span></div>
+        <div class="feature"><strong>🕐 Prayer times</strong><span>Computed locally on your device, with notification, vibration, and sound alarms.</span></div>
+        <div class="feature"><strong>🧭 Qibla compass</strong><span>GPS-based direction to the Kaaba, right in the app.</span></div>
+        <div class="feature"><strong>📅 Hijri calendar</strong><span>Gregorian + Hijri dates with a per-day prayer panel.</span></div>
+        <div class="feature"><strong>🔥 Streaks &amp; khatm</strong><span>Daily reading streaks and khatm (completion) tracking to keep you going.</span></div>
+        <div class="feature"><strong>📦 Content packs</strong><span>Download, update, or delete translations, tafsir, and AI data on demand — your storage, your choice.</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Install</h2>
+      <div class="card">
+        <p>Arivu is free on the <a href="https://play.google.com/store/apps/details?id=com.ziyaulhuk.arivu" target="_blank" rel="noopener">Google Play Store</a>. Install it, sign in to nothing, and start reading.</p>
+        <p>After install you can optionally download extra content packs (translations, tafsir, AI search data) from Settings — each pack is a plain content file, and you can remove any of them at any time.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <div class="card">
+        <p>No accounts, no analytics, no advertising, no data collection. All content and your location (for prayer times and Qibla) live only on your device. <a href="/arivu-privacy.html">Read the full privacy policy →</a></p>
+      </div>
+    </section>
+
+    <footer>Built with plain HTML &amp; CSS · Hosted on GitHub Pages · <a href="/">ziyaulhuk.github.io</a></footer>
+  </div>
+</body>
+</html>
